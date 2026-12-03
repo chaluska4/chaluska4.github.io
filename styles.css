@@ -4491,6 +4491,47 @@ body {
     box-shadow: 0 16px 36px rgba(11, 18, 30, 0.48);
 }
 
+.vaccine-dashboard-card {
+    background-color: #0a0d12;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(11, 14, 20, 0.48) 0%,
+            rgba(11, 14, 20, 0.62) 50%,
+            rgba(11, 14, 20, 0.78) 100%
+        ),
+        url("assets/stock-market-bg.png");
+    background-size: cover, cover;
+    background-position: center center, center 45%;
+    background-repeat: no-repeat, no-repeat;
+    border-color: rgba(90, 134, 176, 0.75);
+    position: relative;
+    overflow: hidden;
+}
+
+.vaccine-dashboard-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(11, 14, 20, 0.3) 0%,
+        rgba(11, 14, 20, 0.48) 55%,
+        rgba(11, 14, 20, 0.62) 100%
+    );
+    z-index: 0;
+    pointer-events: none;
+}
+
+.vaccine-dashboard-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.vaccine-dashboard-card:hover {
+    border-color: rgba(90, 134, 176, 0.95);
+}
+
 .sfg-checker-card {
     background-color: #0a0d12;
     background-image:
