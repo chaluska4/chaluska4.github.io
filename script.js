@@ -150,6 +150,21 @@ const projectTabButtons = document.querySelectorAll('.project-tab-button');
 const projectCards = document.querySelectorAll('#project-grid .project-card');
 const projectGrid = document.getElementById('project-grid');
 
+function syncProjectGridState(filter = 'all') {
+    if (!projectGrid) return;
+
+    let visibleCount = 0;
+    projectCards.forEach(card => {
+        const categories = (card.getAttribute('data-category') || '').split(/\s+/).filter(Boolean);
+        const isVisible = filter === 'all' || categories.includes(filter);
+        card.hidden = !isVisible;
+        if (isVisible) visibleCount += 1;
+    });
+
+    projectGrid.classList.toggle('is-all', filter === 'all');
+    projectGrid.dataset.visibleCount = String(visibleCount);
+}
+
 document.querySelectorAll('.project-chips').forEach(chipGroup => {
     const chips = Array.from(chipGroup.querySelectorAll(':scope > span'));
     if (chips.length <= 6) return;
@@ -169,7 +184,7 @@ document.querySelectorAll('.project-chips').forEach(chipGroup => {
 
 projectTabButtons.forEach(button => {
     button.addEventListener('click', () => {
-        const targetFilter = button.getAttribute('data-project-filter');
+        const targetFilter = button.getAttribute('data-project-filter') || 'all';
         
         projectTabButtons.forEach(btn => {
             btn.classList.remove('active');
@@ -178,15 +193,7 @@ projectTabButtons.forEach(button => {
         
         button.classList.add('active');
         button.setAttribute('aria-pressed', 'true');
-        projectGrid?.classList.toggle('is-all', targetFilter === 'all');
-
-        let visibleCount = 0;
-        projectCards.forEach(card => {
-            const categories = (card.getAttribute('data-category') || '').split(/\s+/);
-            card.hidden = targetFilter !== 'all' && !categories.includes(targetFilter);
-            if (!card.hidden) visibleCount += 1;
-        });
-        if (projectGrid) projectGrid.dataset.visibleCount = String(visibleCount);
+        syncProjectGridState(targetFilter);
     });
 
     // Keyboard navigation for project tabs
@@ -212,6 +219,10 @@ projectTabButtons.forEach(button => {
         }
     });
 });
+
+syncProjectGridState(
+    document.querySelector('.project-tab-button.active')?.getAttribute('data-project-filter') || 'all'
+);
 
 // Minimal scroll animations using Intersection Observer
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
