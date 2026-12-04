@@ -1,0 +1,13 @@
+---
+description: Always deploy website changes to production after completing work
+alwaysApply: true
+---
+
+# Always Push To Production
+
+After completing website changes in this repo, commit the relevant files and push to `origin main` without waiting for a separate deploy request.
+
+- Treat `main` as production (GitHub Pages / colinhaluska.com).
+- Exclude junk files like `.DS_Store`.
+- Run available quick checks before pushing.
+- Confirm the push succeeded.
