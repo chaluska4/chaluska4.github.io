@@ -3960,9 +3960,9 @@ body {
     background-image:
         linear-gradient(
             to bottom,
-            rgba(11, 14, 20, 0.62) 0%,
-            rgba(11, 14, 20, 0.72) 45%,
-            rgba(11, 14, 20, 0.88) 100%
+            rgba(11, 14, 20, 0.28) 0%,
+            rgba(11, 14, 20, 0.42) 55%,
+            rgba(11, 14, 20, 0.7) 100%
         ),
         url("assets/project-portfolio-bg.jpg");
     background-size: cover;
@@ -3972,15 +3972,7 @@ body {
 }
 
 .portfolio-website-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: rgba(11, 14, 20, 0.28);
-    z-index: 0;
-    pointer-events: none;
+    content: none;
 }
 
 .portfolio-website-card > * {
@@ -3990,9 +3982,11 @@ body {
 
 .portfolio-website-card h3,
 .portfolio-website-card .project-context,
+.portfolio-website-card .project-subtitle,
+.portfolio-website-card .project-summary,
 .portfolio-website-card p {
     color: var(--text-primary);
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
 }
 
 .portfolio-website-card .project-tools span {
@@ -4123,9 +4117,9 @@ body {
     background-image:
         linear-gradient(
             to bottom,
-            rgba(11, 14, 20, 0.58) 0%,
-            rgba(11, 14, 20, 0.7) 50%,
-            rgba(11, 14, 20, 0.86) 100%
+            rgba(11, 14, 20, 0.24) 0%,
+            rgba(11, 14, 20, 0.4) 55%,
+            rgba(11, 14, 20, 0.68) 100%
         ),
         url("assets/project-chi-investments-bg.jpg");
     background-size: cover, cover;
@@ -4137,20 +4131,7 @@ body {
 }
 
 .portfolio-tracker-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: linear-gradient(
-        to bottom,
-        rgba(11, 14, 20, 0.22) 0%,
-        rgba(11, 14, 20, 0.4) 55%,
-        rgba(11, 14, 20, 0.55) 100%
-    );
-    z-index: 0;
-    pointer-events: none;
+    content: none;
 }
 
 .portfolio-tracker-card > * {
@@ -4167,9 +4148,11 @@ body {
 
 .portfolio-tracker-card h3,
 .portfolio-tracker-card .project-context,
+.portfolio-tracker-card .project-subtitle,
+.portfolio-tracker-card .project-summary,
 .portfolio-tracker-card p {
     color: var(--text-primary);
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
 }
 
 .portfolio-tracker-card .project-tools span {
@@ -4371,9 +4354,9 @@ body {
     background-image:
         linear-gradient(
             150deg,
-            rgba(11, 14, 20, 0.78) 0%,
-            rgba(11, 18, 29, 0.86) 48%,
-            rgba(7, 10, 16, 0.94) 100%
+            rgba(11, 14, 20, 0.42) 0%,
+            rgba(11, 18, 29, 0.55) 48%,
+            rgba(7, 10, 16, 0.78) 100%
         ),
         url("assets/project-close-acceleration-bg.jpg");
     background-position: center, center top;
@@ -4384,17 +4367,14 @@ body {
 }
 
 .close-acceleration-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to bottom,
-        rgba(11, 14, 20, 0.35) 0%,
-        rgba(11, 14, 20, 0.55) 55%,
-        rgba(11, 14, 20, 0.7) 100%
-    );
-    z-index: 0;
-    pointer-events: none;
+    content: none;
+}
+
+.close-acceleration-card h3,
+.close-acceleration-card .project-eyebrow,
+.close-acceleration-card .project-summary,
+.close-acceleration-card .project-footnote {
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
 }
 
 .project-featured-layout,
@@ -4558,9 +4538,9 @@ body {
     background-image:
         linear-gradient(
             to bottom,
-            rgba(11, 14, 20, 0.72) 0%,
-            rgba(11, 14, 20, 0.82) 50%,
-            rgba(11, 14, 20, 0.92) 100%
+            rgba(11, 14, 20, 0.38) 0%,
+            rgba(11, 14, 20, 0.52) 50%,
+            rgba(11, 14, 20, 0.76) 100%
         ),
         url("assets/project-vaccine-dashboard-bg.jpg");
     background-size: cover, cover;
@@ -4572,17 +4552,13 @@ body {
 }
 
 .vaccine-dashboard-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to bottom,
-        rgba(11, 14, 20, 0.28) 0%,
-        rgba(11, 14, 20, 0.48) 55%,
-        rgba(11, 14, 20, 0.62) 100%
-    );
-    z-index: 0;
-    pointer-events: none;
+    content: none;
+}
+
+.vaccine-dashboard-card h3,
+.vaccine-dashboard-card .project-subtitle,
+.vaccine-dashboard-card .project-summary {
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
 }
 
 .vaccine-dashboard-card > * {
