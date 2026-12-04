@@ -3960,14 +3960,13 @@ body {
     background-image:
         linear-gradient(
             to bottom,
-            rgba(26, 29, 35, 0.35) 0%,
-            rgba(26, 29, 35, 0.5) 30%,
-            rgba(26, 29, 35, 0.7) 60%,
-            rgba(26, 29, 35, 0.85) 100%
+            rgba(11, 14, 20, 0.62) 0%,
+            rgba(11, 14, 20, 0.72) 45%,
+            rgba(11, 14, 20, 0.88) 100%
         ),
-        url("assets/portfolio-website-bg.png");
+        url("assets/project-portfolio-bg.jpg");
     background-size: cover;
-    background-position: center center;
+    background-position: center top;
     background-repeat: no-repeat;
     border-color: var(--accent-blue);
 }
@@ -3979,7 +3978,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: rgba(26, 29, 35, 0.4);
+    background-color: rgba(11, 14, 20, 0.28);
     z-index: 0;
     pointer-events: none;
 }
@@ -4122,24 +4121,16 @@ body {
 .portfolio-tracker-card {
     background-color: #0a0d12;
     background-image:
-        /* Dark overlay for text readability */
         linear-gradient(
             to bottom,
-            rgba(26, 29, 35, 0.4) 0%,
-            rgba(26, 29, 35, 0.5) 50%,
-            rgba(26, 29, 35, 0.6) 100%
+            rgba(11, 14, 20, 0.58) 0%,
+            rgba(11, 14, 20, 0.7) 50%,
+            rgba(11, 14, 20, 0.86) 100%
         ),
-        /* Stock market tracker background image */
-        url("assets/stock-market-bg.png");
-    background-size:
-        cover,
-        cover;
-    background-position:
-        center center,
-        center center;
-    background-repeat:
-        no-repeat,
-        no-repeat;
+        url("assets/project-chi-investments-bg.jpg");
+    background-size: cover, cover;
+    background-position: center center, center top;
+    background-repeat: no-repeat, no-repeat;
     border-color: var(--accent-blue);
     position: relative;
     overflow: hidden;
@@ -4152,14 +4143,12 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: 
-        /* Additional dark overlay for text readability */
-        linear-gradient(
-            to bottom,
-            rgba(26, 29, 35, 0.4) 0%,
-            rgba(26, 29, 35, 0.5) 50%,
-            rgba(26, 29, 35, 0.6) 100%
-        );
+    background: linear-gradient(
+        to bottom,
+        rgba(11, 14, 20, 0.22) 0%,
+        rgba(11, 14, 20, 0.4) 55%,
+        rgba(11, 14, 20, 0.55) 100%
+    );
     z-index: 0;
     pointer-events: none;
 }
@@ -4378,12 +4367,34 @@ body {
 
 .close-acceleration-card {
     border-color: rgba(90, 134, 176, 0.72);
-    background:
-        linear-gradient(150deg, rgba(16, 29, 45, 0.88), rgba(11, 18, 29, 0.94) 52%, rgba(7, 10, 16, 0.97)),
-        url("assets/close-acceleration-bg.jpg");
-    background-position: center, center 52%;
+    background-color: #0a0d12;
+    background-image:
+        linear-gradient(
+            150deg,
+            rgba(11, 14, 20, 0.78) 0%,
+            rgba(11, 18, 29, 0.86) 48%,
+            rgba(7, 10, 16, 0.94) 100%
+        ),
+        url("assets/project-close-acceleration-bg.jpg");
+    background-position: center, center top;
     background-repeat: no-repeat;
     background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.close-acceleration-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(11, 14, 20, 0.35) 0%,
+        rgba(11, 14, 20, 0.55) 55%,
+        rgba(11, 14, 20, 0.7) 100%
+    );
+    z-index: 0;
+    pointer-events: none;
 }
 
 .project-featured-layout,
@@ -4547,13 +4558,13 @@ body {
     background-image:
         linear-gradient(
             to bottom,
-            rgba(11, 14, 20, 0.48) 0%,
-            rgba(11, 14, 20, 0.62) 50%,
-            rgba(11, 14, 20, 0.78) 100%
+            rgba(11, 14, 20, 0.72) 0%,
+            rgba(11, 14, 20, 0.82) 50%,
+            rgba(11, 14, 20, 0.92) 100%
         ),
-        url("assets/stock-market-bg.png");
+        url("assets/project-vaccine-dashboard-bg.jpg");
     background-size: cover, cover;
-    background-position: center center, center 45%;
+    background-position: center center, center top;
     background-repeat: no-repeat, no-repeat;
     border-color: rgba(90, 134, 176, 0.75);
     position: relative;
@@ -4566,7 +4577,7 @@ body {
     inset: 0;
     background: linear-gradient(
         to bottom,
-        rgba(11, 14, 20, 0.3) 0%,
+        rgba(11, 14, 20, 0.28) 0%,
         rgba(11, 14, 20, 0.48) 55%,
         rgba(11, 14, 20, 0.62) 100%
     );
