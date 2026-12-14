@@ -1,0 +1,12 @@
+{
+  "name": "colin-haluska-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "check": "node scripts/check-site.js && node scripts/check-site.js --self-test && node --check script.js && node --check services/services-page.js && node --check services/projects-data.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.55.1"
+  }
+}

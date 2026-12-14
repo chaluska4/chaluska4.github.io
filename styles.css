@@ -27,27 +27,27 @@
 }
 
 :root {
-    /* Finance terminal palette */
-    --bg-primary: #0B0E14;
-    --bg-secondary: #141A24;
-    --bg-card: #1A2230;
-    --text-primary: #E8EEF7;
-    --text-secondary: #B8C4D6;
-    --text-muted: #8B98AB;
-    --accent-navy: #1A3350;
-    --accent-blue: #3D6B9A;
-    --accent-light: #5A86B0;
-    --border-color: #2A3548;
-    --border-light: #222B3A;
-    --accent-silver: #7A8799;
-    --font-display: 'Instrument Serif', Georgia, serif;
-    --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --bg-primary: #080E19;
+    --bg-secondary: #0E1726;
+    --bg-card: #152135;
+    --text-primary: #F3F0E9;
+    --text-secondary: #A0AEC0;
+    --text-muted: #A0AEC0;
+    --accent-navy: #0E1726;
+    --accent-blue: #D6B477;
+    --accent-light: #D6B477;
+    --border-color: #2A3649;
+    --border-light: #2A3649;
+    --accent-silver: #A7B1C2;
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-    --accent-amber: #E8A45A;
+    --accent-amber: #E99A54;
 }
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 112px;
 }
 
 body {
@@ -68,10 +68,7 @@ body {
     z-index: 0;
     pointer-events: none;
     overflow: hidden;
-    background:
-        radial-gradient(ellipse 80% 50% at 70% 0%, rgba(61, 107, 154, 0.22) 0%, transparent 55%),
-        radial-gradient(ellipse 60% 40% at 10% 90%, rgba(26, 51, 80, 0.35) 0%, transparent 50%),
-        #0B0E14;
+    background: #080F1C;
 }
 
 .ambient-grid {
@@ -4919,8 +4916,8 @@ body {
 }
 
 .form-input.error,
-.form-input:invalid:not(:placeholder-shown):not(:focus) {
-    border-color: #ef4444;
+.form-input[aria-invalid="true"] {
+    border-color: #c56b5a;
 }
 
 .form-input.error:focus {

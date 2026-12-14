@@ -1,0 +1,92 @@
+.case-page {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 140px 24px 64px;
+}
+
+.case-page a {
+    color: #d6b477;
+}
+
+.case-page h1,
+.case-page h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 500;
+}
+
+.case-page h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.15;
+    margin-bottom: 0.4rem;
+}
+
+.case-kicker,
+.case-meta {
+    font-family: var(--font-mono);
+    color: #b7c3d4;
+    font-size: 0.85rem;
+}
+
+.case-page p,
+.case-page li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.case-table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+    border: 1px solid #2A3649;
+    border-radius: 10px;
+    background: #0E1726;
+}
+
+.case-table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+}
+
+.case-table-wrap th,
+.case-table-wrap td {
+    padding: 0.65rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #2A3649;
+}
+
+.case-table-wrap td:nth-child(2),
+.case-table-wrap th:nth-child(2) {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.case-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+}
+
+.case-actions a,
+.bridge-toggle {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.45rem 0.8rem;
+    border-radius: 8px;
+    background: #d6b477;
+    color: #080f1c;
+    font-weight: 600;
+    text-decoration: none;
+    border: 0;
+}
+
+.bridge-panel[hidden] {
+    display: none;
+}
+
+.case-page a:focus-visible,
+.bridge-toggle:focus-visible {
+    outline: 2px solid #e8eef7;
+    outline-offset: 3px;
+}

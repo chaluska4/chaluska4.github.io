@@ -1,0 +1,53 @@
+.ambient-grid,
+.ambient-glow,
+.ambient-scan,
+.ambient-stream,
+.ambient-chart,
+.ambient-orb,
+.ambient-canvas,
+.status-bar {
+    display: none;
+}
+
+.navbar {
+    top: 0;
+    background: rgba(8, 15, 28, 0.92);
+    border-bottom: 1px solid rgba(214, 180, 119, 0.16);
+}
+
+.cta-primary,
+.form-submit {
+    background: #d6b477;
+    color: #080f1c;
+    border-color: #d6b477;
+    box-shadow: none;
+}
+
+.cta-primary:hover,
+.form-submit:hover {
+    background: #e4c894;
+    border-color: #e4c894;
+}
+
+html {
+    scroll-padding-top: 96px;
+}
+
+.services-hero-grid,
+.services-hero-scan,
+.services-hero-orb,
+.services-hero-ticks {
+    display: none;
+}
+
+body.page-services .logo-square {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+body.page-services .logo-monogram {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #d6b477;
+    font-size: 1.45rem;
+}

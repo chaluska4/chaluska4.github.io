@@ -13,14 +13,20 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Validate site files
-        run: |
-          test -f index.html
-          test -f styles.css
-          test -f script.js
-          test -f CNAME
-          test -f assets/Colin_Haluska_Resume.pdf
-          node --check script.js
-          node --check services/services-page.js
-          node --check services/projects-data.js
-          grep -n "power-bi-project-chi.vercel.app" index.html
+      - name: Use Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Static checks
+        run: npm run check
+
+      - name: Browser checks
+        run: npm run test:e2e

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaccine Industry Financial Dashboard | Colin Haluska</title>
+    <meta name="description" content="First place in Muhlenberg’s Data Lab contest. Moderna revenue fell about 90% from 2022 to 2025. Merck, Sanofi and GSK grew combined revenue about 29% from 2019 to 2025.">
+    <link rel="canonical" href="https://colinhaluska.com/projects/vaccine-dashboard/">
+    <meta property="og:title" content="Vaccine Industry Financial Dashboard | Colin Haluska">
+    <meta property="og:description" content="Data Lab first place. Two labeled revenue comparisons across five vaccine manufacturers, 2015–2025.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://colinhaluska.com/projects/vaccine-dashboard/">
+    <meta property="og:image" content="https://colinhaluska.com/assets/og-vaccine.jpg">
+    <meta property="og:image:alt" content="Vaccine dashboard findings: Moderna’s post-2022 decline and growth at three other manufacturers.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://colinhaluska.com/assets/og-vaccine.jpg">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../../brand.css">
+    <link rel="stylesheet" href="../../case.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <main id="main" class="case-page" tabindex="-1">
+        <p class="case-kicker"><a href="/#projects">Back to projects</a></p>
+        <p class="case-meta">1st place · Muhlenberg College Data Lab Visualization Contest · October 2026 · Team Haluska Inc.</p>
+        <h1>Vaccine Industry Financial Dashboard</h1>
+        <p>How did revenue change after the pandemic-era peak across five vaccine manufacturers? Moderna’s revenue fell about 90% from its 2022 peak to 2025. Over a different period, Merck, Sanofi and GSK grew combined revenue by about 29% from 2019 to 2025.</p>
+        <p>I built the Power BI model, the DAX measures and the comparison views. The contest entry is attributed to Haluska Inc. I am not assigning roles to other people.</p>
+
+        <div class="case-table-wrap" role="region" aria-label="Reported revenue comparisons" tabindex="0">
+            <table>
+                <caption>Reported revenue in U.S. dollars. Each row is its own period. Growth is (end ÷ start − 1) × 100.</caption>
+                <thead>
+                    <tr><th>Comparison</th><th>Start</th><th>End</th><th>Change</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Moderna, 2022 to 2025</td><td>$19.3B</td><td>$1.9B</td><td>about −90%</td></tr>
+                    <tr><td>Merck, Sanofi and GSK combined, 2019 to 2025</td><td>$124.4B</td><td>$160.9B</td><td>about +29%</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Moderna: (1.9 ÷ 19.3 − 1) × 100 = −90.2%, shown as about 90% lower. The other three firms: (160.9 ÷ 124.4 − 1) × 100 = +29.3%, shown as about 29% higher. These are not the same window, so the chart does not treat them as one race.</p>
+
+        <h2>Window and sources</h2>
+        <p>The dashboard covers 2015–2025 and labels each year. Figures are in U.S. dollars. Missing values stay missing. They are not filled with zero. Sanofi and GSK figures are converted to dollars. GSK’s 2022 spin-off changes what the later company includes. These firms sell more than vaccines, so a revenue total is not a vaccine-only result. Nothing here claims that a policy caused the change.</p>
+        <h2>Limitation</h2>
+        <p>The contest project’s source list still contains placeholder URLs. This page links to the working dashboard and the pinned project files. Original filings are unverified until each one is checked.</p>
+        <div class="case-actions">
+            <a href="https://power-bi-project-chi.vercel.app/">Dashboard</a>
+            <a href="https://power-bi-project-chi.vercel.app/findings/">Findings</a>
+            <a href="https://github.com/chaluska4/Power-Bi-Project">Source</a>
+            <a href="https://github.com/chaluska4/Power-Bi-Project/blob/f4a04787e8f16a87b38fec4ec40acee53967a02e/content/findings.ts">Reported figures</a>
+            <a href="https://github.com/chaluska4/Power-Bi-Project/blob/f4a04787e8f16a87b38fec4ec40acee53967a02e/content/sources.ts">Caveats</a>
+        </div>
+    </main>
+</body>
+</html>

@@ -3,566 +3,368 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colin | Finance & Business Professional</title>
+    <title>Colin Haluska | Corporate Finance &amp; FP&amp;A Portfolio</title>
+    <meta name="description" content="Explore Colin Haluska’s forecasting, month-end reporting and Power BI projects, internship experience and résumé. Muhlenberg College, May 2027.">
+    <link rel="canonical" href="https://colinhaluska.com/">
+    <meta property="og:title" content="Colin Haluska | Corporate Finance &amp; FP&amp;A Portfolio">
+    <meta property="og:description" content="Forecasting, month-end reporting and Power BI projects from a Muhlenberg College finance senior graduating in May 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://colinhaluska.com/">
+    <meta property="og:image" content="https://colinhaluska.com/assets/og-home.jpg">
+    <meta property="og:image:alt" content="Colin Haluska, Corporate Finance and FP&amp;A, with the Manhattan skyline.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Colin Haluska | Corporate Finance &amp; FP&amp;A Portfolio">
+    <meta name="twitter:description" content="Forecasting, month-end reporting and Power BI projects from a Muhlenberg College finance senior graduating in May 2027.">
+    <meta name="twitter:image" content="https://colinhaluska.com/assets/og-home.jpg">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="alternate icon" href="favicon.ico">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="brand.css">
+    <link rel="stylesheet" href="home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 </head>
-<body>
-    <!-- Skip to main content link for accessibility -->
-    <a href="#home" class="skip-link">Skip to main content</a>
+<body class="page-home">
+    <a href="#main" class="skip-link">Skip to main content</a>
 
-    <!-- Ambient finance-terminal background -->
-    <div id="ambient-bg" class="ambient-bg" aria-hidden="true">
-        <div class="ambient-grid"></div>
-        <div class="ambient-glow ambient-glow-a"></div>
-        <div class="ambient-glow ambient-glow-b"></div>
-        <div class="ambient-glow ambient-glow-c"></div>
-        <div class="ambient-orb ambient-orb-blue-1"></div>
-        <div class="ambient-orb ambient-orb-blue-2"></div>
-        <div class="ambient-orb ambient-orb-blue-3"></div>
-        <div class="ambient-orb ambient-orb-orange-1"></div>
-        <div class="ambient-orb ambient-orb-orange-2"></div>
-        <div class="ambient-orb ambient-orb-orange-3"></div>
-        <div class="ambient-scan"></div>
-        <div class="ambient-stream ambient-stream-1"></div>
-        <div class="ambient-stream ambient-stream-2"></div>
-        <div class="ambient-stream ambient-stream-3"></div>
-        <div class="ambient-chart"></div>
-        <canvas id="ambient-canvas" class="ambient-canvas"></canvas>
-    </div>
-
-    <!-- System status bar -->
-    <div class="status-bar" aria-label="Profile status">
-        <div class="status-bar-inner">
-            <div class="status-left">
-                <span>/ COLIN_HALUSKA /</span>
-                <span class="status-muted">FINANCE-TERMINAL.V26</span>
-            </div>
-            <div class="status-right">
-                <span class="status-item"><i class="status-dot"></i>STATUS <strong>OPEN TO ROLES</strong></span>
-                <span class="status-item"><i class="status-dot"></i>FOCUS <strong>FINANCE · FP&amp;A · OPERATIONS</strong></span>
-                <span class="status-item"><i class="status-dot"></i>BASE <strong>ABERDEEN, NJ</strong></span>
-                <span class="status-item status-clock" id="status-clock">UTC --:--:--</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <header class="navbar" id="navbar">
         <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home" class="logo-link" aria-label="Colin Haluska - Home">
-                    <div class="logo-square">
-                        <span class="logo-monogram">CH</span>
-                    </div>
-                </a>
-            </div>
-            <ul class="nav-menu" id="nav-menu" role="menubar">
-                <li class="nav-item" role="none">
-                    <a href="#home" class="nav-link" role="menuitem">Home</a>
-                </li>
-                <li class="nav-item" role="none">
-                    <a href="#about" class="nav-link" role="menuitem">Profile</a>
-                </li>
-                <li class="nav-item" role="none">
-                    <a href="services/" class="nav-link" role="menuitem">Services</a>
-                </li>
-                <li class="nav-item" role="none">
-                    <a href="#projects" class="nav-link" role="menuitem">Projects</a>
-                </li>
-                <li class="nav-item" role="none">
-                    <a href="#contact" class="nav-link" role="menuitem">Contact</a>
-                </li>
+            <a href="#home" class="logo-link" aria-label="Colin Haluska, home">
+                <span class="logo-monogram">CH</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Overview</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Selected Work</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item nav-item-contact"><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+            <a href="#contact" class="header-contact">Contact <span aria-hidden="true">→</span></a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <aside class="hero-rail" aria-label="Page index">
-            <span class="hero-rail-label">INDEX</span>
-            <a href="#home" class="hero-rail-item active"><span>00</span></a>
-            <a href="#about" class="hero-rail-item"><span>01</span></a>
-            <a href="#services" class="hero-rail-item"><span>02</span></a>
-            <a href="#projects" class="hero-rail-item"><span>03</span></a>
-            <a href="#contact" class="hero-rail-item"><span>04</span></a>
-        </aside>
-
-        <div class="hero-container">
-            <div class="hero-content hero-intro">
-                <p class="hero-kicker">
-                    <span class="hero-kicker-name">Colin Haluska</span>
-                    <span class="hero-kicker-sep">/</span>
-                    <span>Finance Terminal · V26</span>
-                </p>
-
-                <h1 class="hero-headline">
-                    <span class="hero-line"><span class="hero-strong">FINANCE</span> <em>fundamentals,</em></span>
-                    <span class="hero-line"><span class="hero-strong">PRACTICALLY</span> <em>applied.</em></span>
-                </h1>
-
-                <p class="hero-bio">
-                    Finance and Business Administration major at Muhlenberg College with experience in annuity operations, financial analysis, and practical use of AI and modern tools to improve accuracy and speed —
-                    <em>open to roles</em> across finance and financial services.
-                </p>
-
-                <p class="hero-pill">
-                    Open to roles · Aberdeen, NJ · Muhlenberg ’27
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#projects" class="cta-button cta-primary">
-                        <span class="cta-play" aria-hidden="true"></span>
-                        See the Work
-                    </a>
-                    <a href="assets/Colin_Haluska_Resume.pdf" download="Colin_Haluska_Resume.pdf" class="cta-button cta-secondary" aria-label="Download Colin Haluska resume PDF">Résumé.pdf</a>
-                    <a href="#contact" class="cta-button cta-ghost">Start a Thread</a>
+    <main id="main" tabindex="-1">
+        <section id="home" class="hero">
+            <div class="hero-media">
+                <img class="hero-poster" src="assets/NYC-Poster.webp" width="1440" height="684" alt="Night view of the New York skyline, with lit towers under a cloudy sky.">
+                <video id="hero-video" class="hero-video" muted loop playsinline preload="none" poster="assets/NYC-Poster.webp" aria-hidden="true"></video>
+                <div class="hero-shade" aria-hidden="true"></div>
+            </div>
+            <button class="hero-playback" id="hero-playback" type="button" aria-pressed="true" aria-label="Play skyline video">
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h2.5v12H8zM13.5 6H16v12h-2.5z" fill="currentColor"/></svg>
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5-9-5.5z" fill="currentColor"/></svg>
+            </button>
+            <div class="hero-copy">
+                <p class="place-label"><span>New Jersey</span><span class="place-rule" aria-hidden="true"></span><span>New York</span></p>
+                <h1>Colin Haluska</h1>
+                <p class="hero-role">Corporate Finance <span class="amp">&amp;</span> FP<span class="amp">&amp;</span>A</p>
+                <p class="hero-lede">I build financial models, explain budget variances and automate month-end reporting.</p>
+                <p class="hero-class">Muhlenberg College · Finance &amp; Business Administration · Class of 2027</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-gold">Explore my work <span aria-hidden="true">↓</span></a>
+                    <a href="assets/Colin_Haluska_Resume.pdf" download="Colin_Haluska_Resume.pdf" class="btn-quiet">View résumé <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Profile / About Section -->
-    <section id="about" class="section profile-section">
-        <div class="container profile-shell">
-            <aside class="profile-rail" aria-label="Section index">
-                <a href="#home" class="rail-item" data-rail="00"><span>00</span></a>
-                <a href="#about" class="rail-item active" data-rail="01"><span>01</span><em>PROFILE</em></a>
-                <a href="#services" class="rail-item" data-rail="02"><span>02</span></a>
-                <a href="#projects" class="rail-item" data-rail="03"><span>03</span></a>
-                <a href="#contact" class="rail-item" data-rail="04"><span>04</span></a>
-            </aside>
-
-            <div class="profile-main">
-                <header class="profile-header">
-                    <h2 class="profile-title">Profile</h2>
-                </header>
-
-                <div class="profile-layout">
-                    <div class="profile-media">
-                        <figure class="profile-portrait">
-                            <img src="assets/profile-headshot.png" alt="Colin Haluska professional headshot">
+        <section id="projects" class="paper">
+            <div class="container">
+                <div class="project-tab-buttons" role="group" aria-label="Filter projects">
+                    <button class="project-tab-button active" type="button" data-project-filter="all" aria-pressed="true">All</button>
+                    <button class="project-tab-button" type="button" data-project-filter="fpa" aria-pressed="false">FP&amp;A &amp; Reporting</button>
+                    <button class="project-tab-button" type="button" data-project-filter="fintech" aria-pressed="false">Fintech &amp; Automation</button>
+                </div>
+                <p id="project-count" class="project-count" aria-live="polite">Showing 4 projects</p>
+                <div class="work-grid" id="project-grid" data-visible-count="4">
+                    <article class="work-card flagship" data-category="fintech fpa">
+                        <div class="flagship-copy">
+                            <p class="kicker">Selected work</p>
+                            <h3>Close Acceleration Pack</h3>
+                            <p class="deck">An automated month-end close for a simulated business.</p>
+                            <p>December operating income missed budget by $58,521.26 and beat the latest forecast by $14,981.48. Revenue was the largest shortfall. The budget bridge reconciles to $0.00. Figures are synthetic.</p>
+                            <div class="text-links">
+                                <a href="projects/close-acceleration/">Read case study <span aria-hidden="true">→</span></a>
+                                <a href="https://close-acceleration-pack.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                                <a href="https://close-acceleration-pack.vercel.app/#/outputs" target="_blank" rel="noopener noreferrer">Excel outputs</a>
+                                <a href="https://github.com/chaluska4/close-acceleration-pack" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                        <figure class="brief-card">
+                            <figcaption>December operating income</figcaption>
+                            <div class="brief-legend"><span class="swatch budget"></span> Budget <span class="swatch actual"></span> Actual</div>
+                            <div class="bar-row">
+                                <span>Operating income</span>
+                                <span class="bar budget" style="--w: 100%"><em>$167,380</em></span>
+                            </div>
+                            <div class="bar-row">
+                                <span>Operating income</span>
+                                <span class="bar actual" style="--w: 65%"><em>$108,859</em></span>
+                            </div>
+                            <p class="brief-note">Actual is 65% of the budgeted operating income. The full seven-line bridge is in the case study.</p>
                         </figure>
-                    </div>
+                    </article>
 
-                    <div class="profile-body">
-                        <p class="profile-lede">
-                            Finance and Business Administration major at Muhlenberg College (Expected <span class="accent">May 2027</span>). Recent <span class="accent">Annuity Operations Intern at SFG Annuity Advisors</span> (June–August 2026), with experience building Azure AI document-review workflows, FP&amp;A reporting automation, and Power BI financial dashboards.
-                        </p>
-                        <p class="profile-tech">
-                            Stack &amp; tools // Excel · Power BI · DAX · Python · SQL (SQLite) · Microsoft Azure · React · Claude · ChatGPT · Claude Code · Cursor · AI agents · Bloomberg Terminal
-                        </p>
-
-                        <div class="profile-stats" aria-label="Key profile metrics">
-                            <div class="stat-card">
-                                <div class="stat-value">2027<span class="stat-unit">yr</span></div>
-                                <div class="stat-label">expected graduation — muhlenberg</div>
-                            </div>
-                            <div class="stat-card">
-                                <div class="stat-value">Jun<span class="stat-unit">–Aug</span></div>
-                                <div class="stat-label">sfg annuity ops intern — 2026</div>
-                            </div>
-                            <div class="stat-card">
-                                <div class="stat-value">1st<span class="stat-unit">place</span></div>
-                                <div class="stat-label">muhlenberg data lab visualization contest</div>
-                            </div>
-                            <div class="stat-card">
-                                <div class="stat-value">2<span class="stat-unit">certs</span></div>
-                                <div class="stat-label">bloomberg bmc · bff credentials</div>
-                            </div>
-                        </div>
-
-                        <div class="about-tabs profile-tabs">
-                            <div class="tab-buttons" role="tablist" aria-label="Profile detail tabs">
-                                <button class="tab-button active" data-tab="experience" role="tab" aria-selected="true" aria-controls="tab-experience" id="tab-button-experience">Experience</button>
-                                <button class="tab-button" data-tab="skills" role="tab" aria-selected="false" aria-controls="tab-skills" id="tab-button-skills">Skills</button>
-                                <button class="tab-button" data-tab="certifications" role="tab" aria-selected="false" aria-controls="tab-certifications" id="tab-button-certifications">Certs</button>
-                                <button class="tab-button" data-tab="education" role="tab" aria-selected="false" aria-controls="tab-education" id="tab-button-education">Education</button>
-                            </div>
-                            <div class="tab-content">
-                                <div class="tab-pane active" id="tab-experience" role="tabpanel" aria-labelledby="tab-button-experience">
-                                    <div class="experience-timeline">
-                                        <div class="experience-item">
-                                            <div class="experience-marker">
-                                                <div class="experience-circle"></div>
-                                                <div class="experience-line"></div>
-                                            </div>
-                                            <div class="experience-content">
-                                                <div class="experience-heading-row">
-                                                    <h3 class="experience-title">Annuity Operations Intern <span class="experience-at">@ SFG Annuity Advisors</span></h3>
-                                                    <span class="experience-when">JUN '26 – AUG '26</span>
-                                                </div>
-                                                <p class="experience-company">Brielle, NJ</p>
-                                                <div class="experience-role-focus">
-                                                    <h4>Selected Impact:</h4>
-                                                    <ul class="experience-list">
-                                                        <li>Built an AI document review workflow using <span class="accent">Microsoft Azure</span> and <span class="accent">Claude Code</span> to scan <span class="accent">10+</span> annuity document categories, flag NIGO issues, and generate reports for human review</li>
-                                                        <li>Applied cloud security research to support secure handling of sensitive client and financial information within the Azure workflow</li>
-                                                        <li>Consolidated reference materials for <span class="accent">22 carriers</span>, licensing protocols, and wire instructions into a searchable registry supporting transfer and funding workflows</li>
-                                                    </ul>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <div class="experience-item">
-                                            <div class="experience-marker">
-                                                <div class="experience-circle"></div>
-                                                <div class="experience-line"></div>
-                                            </div>
-                                            <div class="experience-content">
-                                                <div class="experience-heading-row">
-                                                    <h3 class="experience-title">Financial Analyst Intern <span class="experience-at">@ Astro Intelligence Labs</span></h3>
-                                                    <span class="experience-when">JUN '25 – DEC '25</span>
-                                                </div>
-                                                <p class="experience-company">Houston, TX (Remote)</p>
-                                                <div class="experience-role-focus">
-                                                    <h4>Selected Impact:</h4>
-                                                    <ul class="experience-list">
-                                                        <li>Owned budgeting and forecasting for a business generating approximately <span class="accent">$160K</span> in monthly revenue; built Excel models to project revenue and key cost drivers, including payroll, AI model usage, cloud hosting, R&amp;D, and travel</li>
-                                                        <li>Streamlined monthly reporting with an AI-assisted Microsoft Azure workflow that generated financial reports, KPI dashboards, and draft executive summaries; worked with Engineering to verify safeguards and retained human approval</li>
-                                                        <li>Flagged a ~<span class="accent">10%</span> increase in AI spending despite stable operating metrics; traced it to token usage without guardrails and partnered with Engineering to resolve the issue</li>
-                                                        <li>Presented month-over-month revenue changes to leadership using price-volume-mix analysis</li>
-                                                    </ul>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="tab-pane" id="tab-skills" role="tabpanel" aria-labelledby="tab-button-skills">
-                                    <div class="skills-grid">
-                                        <div class="skill-category">
-                                            <h4>Financial &amp; Operations</h4>
-                                            <p>Financial Modeling, Budgeting &amp; Forecasting, Variance Analysis, KPI Reporting, Financial Statement Analysis, Month-End Close, Internal Controls, Annuity Operations, Equity Research</p>
-                                        </div>
-                                        <div class="skill-category">
-                                            <h4>Technical &amp; Software</h4>
-                                            <p>Excel, Power BI, DAX, Data Modeling, Python, SQL (SQLite), Microsoft Azure, React, Claude, ChatGPT, Claude Code, Cursor, AI agents</p>
-                                        </div>
-                                        <div class="skill-category">
-                                            <h4>Certifications</h4>
-                                            <p>Bloomberg Market Concepts (BMC) · Bloomberg Finance Fundamentals (BFF)</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="tab-pane" id="tab-certifications" role="tabpanel" aria-labelledby="tab-button-certifications">
-                                    <div class="certifications-grid">
-                                        <div class="certification-card">
-                                            <div class="cert-logo bloomberg-logo">
-                                                <span class="bloomberg-b">B</span>
-                                            </div>
-                                            <h3 class="cert-name">Bloomberg Finance Fundamentals</h3>
-                                            <p class="cert-issuer">Bloomberg</p>
-                                            <p class="cert-date">Issued Dec 2024</p>
-                                            <p class="cert-id">Credential ID: q4tVzU1zVcahAK8TYicGfvEm</p>
-                                            <div class="cert-skills">
-                                                <span>Portfolio Management</span>
-                                                <span>Stock Exchange</span>
-                                                <span>Financial Analysis</span>
-                                            </div>
-                                        </div>
-                                        <div class="certification-card">
-                                            <div class="cert-logo bloomberg-logo">
-                                                <span class="bloomberg-b">B</span>
-                                            </div>
-                                            <h3 class="cert-name">Bloomberg Market Concepts</h3>
-                                            <p class="cert-issuer">Bloomberg</p>
-                                            <p class="cert-date">Issued Dec 2024</p>
-                                            <p class="cert-id">Credential ID: 1UFW2xK2YmkE1ca3EGpJBkPB</p>
-                                            <div class="cert-skills">
-                                                <span>Market Concepts</span>
-                                                <span>Financial Markets</span>
-                                                <span>Investment Analysis</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="tab-pane" id="tab-education" role="tabpanel" aria-labelledby="tab-button-education">
-                                    <div class="education-timeline">
-                                        <div class="education-item">
-                                            <div class="education-marker">
-                                                <div class="education-circle"></div>
-                                                <div class="education-line"></div>
-                                            </div>
-                                            <div class="education-content">
-                                                <h3 class="education-school">Muhlenberg College</h3>
-                                                <p class="education-dates">Allentown, PA · Expected May 2027</p>
-                                                <p class="education-degree">Majors: Finance and Business Administration</p>
-                                                <div class="coursework-section">
-                                                    <h4>Leadership &amp; Activities</h4>
-                                                    <div class="coursework-category">
-                                                        <h5>Leadership</h5>
-                                                        <ul class="course-list">
-                                                            <li>Investment Society — Member Analyst (October 2023 – Present); conduct fundamental equity research and financial statement analysis for a student-managed $1.5M fund</li>
-                                                            <li>Haluska Hoops — Founder &amp; Head Trainer (June 2026 – Present); built a basketball training business with $8,000+ in revenue, 18+ clients, and 175,000+ organic social views</li>
-                                                            <li>Muhlenberg Intramural Basketball — Commissioner (February 2026 – Present); manage a 160+ participant, 60+ game league and secured four-figure referee funding with a cost proposal based on historical pay rates</li>
-                                                            <li>Muhlenberg Men’s Basketball — NCAA Athlete (2023 – 2025); balanced 20 to 25 hours of weekly basketball commitments with coursework and campus involvement</li>
-                                                        </ul>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Preview Section -->
-    <section id="services" class="section services-section services-preview section-alt">
-        <div class="container">
-            <header class="services-header">
-                <p class="services-eyebrow">SERVICES</p>
-                <h2 class="services-headline">Modern Websites for Financial Professionals</h2>
-                <p class="services-intro">
-                    I design and develop professional websites for financial advisors and service-based businesses, combining technical development with experience in finance, marketing, and advisor support.
-                </p>
-            </header>
-            <div class="services-preview-cta">
-                <a href="services/" class="cta-button cta-primary" aria-label="Learn more about website development services">Learn More</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-tabs">
-                <div class="project-tab-buttons" role="group" aria-label="Filter projects by category">
-                    <button class="project-tab-button active" data-project-filter="all" aria-pressed="true">All</button>
-                    <button class="project-tab-button" data-project-filter="web" aria-pressed="false">Web</button>
-                    <button class="project-tab-button" data-project-filter="fintech" aria-pressed="false">Fintech &amp; Automation</button>
-                    <button class="project-tab-button" data-project-filter="fpa" aria-pressed="false">FP&amp;A &amp; Reporting</button>
-                </div>
-                <div class="projects-content">
-                    <div class="projects-grid is-all" id="project-grid" data-visible-count="5" aria-live="polite">
-                        <article class="project-card close-acceleration-card" data-category="fintech fpa">
-                            <div class="project-featured-layout">
-                                <div class="project-featured-copy">
-                                    <h3>Close Acceleration Pack</h3>
-                                    <p class="project-eyebrow">FP&amp;A REPORTING AUTOMATION · INDEPENDENT PROJECT · SYNTHETIC DATA · SEP–OCT 2026</p>
-                                    <p class="project-summary">Analyzed 12 months of actual, budget, and forecast P&amp;L data, flagged material variances, identified key drivers, and reconciled the operating income bridge to a $0 difference. Built three Excel reports and an executive KPI dashboard; designed a five-day close checklist with 12 controls and bank reconciliation exception tracking.</p>
-                                    <p class="project-footnote">Synthetic data only. Built with Python, SQLite, Excel, and React.</p>
-                                </div>
-                                <div class="project-featured-details">
-                                    <div class="project-stats" aria-label="Close Acceleration Pack statistics">
-                                        <div class="project-stat"><strong>12</strong><span>Months of data</span></div>
-                                        <div class="project-stat"><strong>3</strong><span>Excel deliverables</span></div>
-                                        <div class="project-stat"><strong>12</strong><span>Controls logged</span></div>
-                                        <div class="project-stat"><strong>$0</strong><span>Bridge difference</span></div>
-                                        <div class="project-stat"><strong>5</strong><span>Day close checklist</span></div>
-                                    </div>
-                                    <div class="project-chips" aria-label="Technologies and capabilities">
-                                        <span>Variance Analysis</span>
-                                        <span>Operating Income Bridge</span>
-                                        <span>KPI Dashboard</span>
-                                        <span>Python</span>
-                                        <span>SQLite</span>
-                                        <span>React</span>
-                                    </div>
-                                    <div class="project-actions">
-                                        <a href="https://close-acceleration-pack.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-button" aria-label="View Close Acceleration Pack live demo"><span>View Live Demo</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card vaccine-dashboard-card" data-category="fpa">
+                    <article class="work-card story" data-category="fpa">
+                        <figure class="work-shot">
+                            <img src="assets/project-vaccine-dashboard-bg.jpg" width="1200" height="681" alt="Vaccine industry dashboard comparing revenue across five manufacturers." loading="lazy">
+                        </figure>
+                        <div>
+                            <p class="kicker">1st place · Data Lab · Oct 2026</p>
                             <h3>Vaccine Industry Financial Dashboard</h3>
-                            <p class="project-subtitle">1st Place · Muhlenberg College Data Lab Visualization Contest · Oct 2026</p>
-                            <p class="project-summary">Built a Power BI dashboard comparing 10 years of financial performance across five vaccine makers. Highlighted a 90% revenue decline from Moderna’s 2022 peak and 29% combined revenue growth at Merck, Sanofi, and GSK from 2019 to 2025. Converted figures to U.S. dollars, calculated consistent revenue-growth and R&amp;D-as-a-share-of-revenue measures, and checked results against source data.</p>
-                            <div class="project-chips" aria-label="Technologies and capabilities">
-                                <span>Power BI</span>
-                                <span>DAX</span>
-                                <span>Excel</span>
-                                <span>Python</span>
-                                <span>Financial Analysis</span>
-                                <span>Data Visualization</span>
+                            <p>How did revenue change after the pandemic-era peak? Moderna fell about 90% from 2022 to 2025. Over a different period, Merck, Sanofi and GSK grew combined revenue about 29% from 2019 to 2025.</p>
+                            <div class="text-links">
+                                <a href="projects/vaccine-dashboard/">Read findings <span aria-hidden="true">→</span></a>
+                                <a href="https://power-bi-project-chi.vercel.app/" target="_blank" rel="noopener noreferrer">Dashboard</a>
+                                <a href="https://github.com/chaluska4/Power-Bi-Project" target="_blank" rel="noopener noreferrer">GitHub</a>
                             </div>
-                            <div class="project-actions">
-                                <a href="https://power-bi-project-chi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-button" aria-label="View Vaccine Industry Financial Dashboard live demo"><span>View Live Demo</span></a>
-                            </div>
-                        </article>
+                        </div>
+                    </article>
 
-                        <article class="project-card portfolio-tracker-card chi-investments-card" data-category="fintech">
+                    <article class="work-card story story-flip" data-category="fintech">
+                        <figure class="work-shot">
+                            <img src="assets/project-chi-investments-bg.jpg" width="1200" height="679" alt="Paper-trading screen showing cash, holdings and a ledger. Illustrative data only." loading="lazy">
+                        </figure>
+                        <div>
+                            <p class="kicker">Paper trading · illustrative</p>
                             <h3>Colin Haluska Investments</h3>
-                            <p class="project-subtitle">Founder &amp; Developer · March 2026 – Present</p>
-                            <p class="project-summary">Built a full-stack paper-trading platform with buy/sell orders, portfolio holdings, real-time P&amp;L, a transaction ledger, market-data APIs, and cash-validation logic that mirrors core brokerage workflows.</p>
-                            <div class="project-chips" aria-label="Technologies and capabilities">
-                                <span>Full-Stack Development</span>
-                                <span>Paper Trading Engine</span>
-                                <span>Portfolio Ledger Accounting</span>
-                                <span>Real-Time Market Data</span>
-                                <span>JWT Authentication Security</span>
-                                <span>Multi-Portfolio Architecture</span>
-                                <span>RESTful API Backend</span>
-                                <span>Database Engineering</span>
-                                <span>Cloud Deployment &amp; DevOps</span>
-                                <span>Cybersecurity &amp; App Security</span>
-                                <span>Financial Systems &amp; FinTech Engineering</span>
+                            <p>A paper-trading platform that tracks cash, holdings and profit from a transaction ledger. Orders check available cash before they post. No registration is required to understand the idea.</p>
+                            <div class="text-links">
+                                <a href="https://www.colinhaluskainvestments.com/" target="_blank" rel="noopener noreferrer">Visit platform <span aria-hidden="true">→</span></a>
                             </div>
-                            <div class="project-actions">
-                                <a href="https://www.colinhaluskainvestments.com/" target="_blank" rel="noopener noreferrer" class="project-link-button" aria-label="View Colin Haluska Investments website application">
-                                    <span>View Website Application</span>
-                                </a>
-                            </div>
-                        </article>
+                        </div>
+                    </article>
 
-                        <article class="project-card sfg-checker-card" data-category="fintech">
+                    <article class="work-card story" data-category="fintech">
+                        <figure class="work-shot">
+                            <img src="assets/project-sfg-checker.jpg" width="1200" height="679" alt="SFG Application Checker sign-in screen." loading="lazy">
+                        </figure>
+                        <div>
+                            <p class="kicker">Internal project · Summer 2026</p>
                             <h3>SFG Application Checker</h3>
-                            <p class="project-subtitle">Internal Annuity Packet Review Automation</p>
-                            <p class="project-summary">AI document review workflow built for SFG Annuity Advisors using Microsoft Azure and Claude Code to scan 10+ annuity document categories, flag NIGO issues, and generate reports for human review.</p>
-                            <div class="project-chips" aria-label="Technologies and capabilities">
-                                <span>Microsoft Azure</span>
-                                <span>Claude Code</span>
-                                <span>Document Review</span>
-                                <span>NIGO Detection</span>
-                                <span>Annuity Operations</span>
-                                <span>Human Review Reports</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="project-link-button" disabled aria-label="SFG Application Checker is for internal use only">
-                                    <span>Internal Use Only</span>
-                                </button>
-                            </div>
-                        </article>
+                            <p>Incomplete annuity packets are flagged across 10+ document categories for a person to review. “Not in good order” is marked, not decided, by the workflow. This is separate from the carrier reference hub. No public demo.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                        <article class="project-card portfolio-website-card" data-category="web">
-                            <h3>Personal Portfolio Website</h3>
-                            <p class="project-subtitle">Web</p>
-                            <p class="project-summary">Built a responsive, professional portfolio website using HTML, CSS, and JavaScript. Features include smooth navigation, tabbed content sections, and a modern corporate design aesthetic.</p>
-                            <div class="project-chips" aria-label="Technologies and capabilities">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Responsive Design</span>
+        <section id="about" class="paper about-section">
+            <div class="container about-layout">
+                <div class="about-side">
+                    <figure class="portrait">
+                        <img src="assets/profile-headshot.png" width="675" height="900" alt="Colin Haluska professional headshot.">
+                    </figure>
+                </div>
+                <div class="about-copy" id="profile">
+                    <h2>About Me</h2>
+                    <p>I’m a Finance and Business Administration senior at Muhlenberg College, graduating in May 2027. My interests center on corporate finance, financial planning and analysis, and using technology to improve financial decision-making.</p>
+                    <p>Outside of finance, I founded Haluska Hoops, a youth basketball training business, and previously competed in NCAA Division III basketball.</p>
+                    <ul class="about-highlights">
+                        <li><strong>$1.5M</strong><span>Student-managed fund, equity analyst</span></li>
+                        <li><strong>2</strong><span>Finance internships</span></li>
+                        <li><strong>2027</strong><span>Expected graduation</span></li>
+                    </ul>
+                    <div class="about-tablist" role="tablist" aria-label="Background">
+                        <button class="about-tab" id="tab-experience" type="button" role="tab" aria-selected="true" aria-controls="panel-experience" tabindex="0" data-about-tab="experience">Experience</button>
+                        <button class="about-tab" id="education" type="button" role="tab" aria-selected="false" aria-controls="panel-education" tabindex="-1" data-about-tab="education">Education</button>
+                        <button class="about-tab" id="skills" type="button" role="tab" aria-selected="false" aria-controls="panel-skills" tabindex="-1" data-about-tab="skills">Skills</button>
+                        <button class="about-tab" id="leadership" type="button" role="tab" aria-selected="false" aria-controls="panel-leadership" tabindex="-1" data-about-tab="leadership">Leadership</button>
+                        <button class="about-tab" id="credentials" type="button" role="tab" aria-selected="false" aria-controls="panel-credentials" tabindex="-1" data-about-tab="credentials">Credentials</button>
+                        <span class="about-indicator" aria-hidden="true"></span>
+                    </div>
+                    <div class="about-panels">
+                        <div id="panel-experience" class="about-panel" role="tabpanel" aria-labelledby="tab-experience">
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>SFG Annuity Advisors</h3>
+                                        <p class="post-title">Annuity Operations Intern</p>
+                                    </div>
+                                    <p class="post-meta">June–August 2026 · Brielle, NJ</p>
+                                </header>
+                                <ul>
+                                    <li>Built a document review workflow across 10+ annuity categories that flags incomplete packets and prepares a report for human review.</li>
+                                    <li>Brought reference material for 22 carriers, including licensing and funding notes, into one searchable registry.</li>
+                                </ul>
+                            </article>
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>Astro Intelligence Labs</h3>
+                                        <p class="post-title">Financial Analyst Intern</p>
+                                    </div>
+                                    <p class="post-meta">June–December 2025 · Houston, TX, remote</p>
+                                </header>
+                                <ul>
+                                    <li>Owned budgeting and forecasting for payroll, AI usage, cloud hosting, research, and travel, and presented month-over-month revenue with price-volume-mix analysis.</li>
+                                    <li>Traced an approximately 10% increase in AI spend, with stable operating metrics, to token usage and investigated it with Engineering.</li>
+                                </ul>
+                            </article>
+                        </div>
+                        <div id="panel-education" class="about-panel" role="tabpanel" aria-labelledby="education" hidden>
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>Muhlenberg College</h3>
+                                        <p class="post-title">Finance and Business Administration</p>
+                                    </div>
+                                    <p class="post-meta">Allentown, PA · Expected May 2027</p>
+                                </header>
+                            </article>
+                        </div>
+                        <div id="panel-skills" class="about-panel" role="tabpanel" aria-labelledby="skills" hidden>
+                            <div class="skill-columns">
+                                <div>
+                                    <h3>Financial planning <span class="amp">&amp;</span> analysis</h3>
+                                    <p>Budgeting, forecasting, financial modeling, variance analysis, management reporting, and financial statement analysis.</p>
+                                </div>
+                                <div>
+                                    <h3>Financial technology <span class="amp">&amp;</span> automation</h3>
+                                    <p>Python, SQL, Microsoft Azure, Excel automation, financial workflow development, and AI-assisted operational processes.</p>
+                                </div>
+                                <div>
+                                    <h3>Business intelligence</h3>
+                                    <p>Power BI, DAX, data visualization, KPI development, executive dashboards, and financial data interpretation.</p>
+                                </div>
                             </div>
-                            <div class="project-actions">
-                                <a href="https://chaluska4.github.io" target="_blank" rel="noopener noreferrer" class="project-link-button" aria-label="Visit the personal portfolio website">
-                                    <span>Visit Website</span>
-                                </a>
-                            </div>
-                        </article>
+                        </div>
+                        <div id="panel-leadership" class="about-panel" role="tabpanel" aria-labelledby="leadership" hidden>
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>Haluska Hoops</h3>
+                                        <p class="post-title">Founder</p>
+                                    </div>
+                                    <p class="post-meta">June 2026 – Present</p>
+                                </header>
+                                <p>Started a youth basketball training business and run the sessions, scheduling, and client work.</p>
+                            </article>
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>Muhlenberg men’s basketball</h3>
+                                        <p class="post-title">NCAA Division III</p>
+                                    </div>
+                                    <p class="post-meta">2023–2025</p>
+                                </header>
+                                <p>Competed while carrying a full course load.</p>
+                            </article>
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>Investment Society</h3>
+                                        <p class="post-title">Equity analyst</p>
+                                    </div>
+                                    <p class="post-meta">October 2023 – Present</p>
+                                </header>
+                                <p>Research equities for a student-managed $1.5M fund.</p>
+                            </article>
+                            <article class="post">
+                                <header class="post-head">
+                                    <div>
+                                        <h3>Intramural basketball</h3>
+                                        <p class="post-title">Commissioner</p>
+                                    </div>
+                                    <p class="post-meta">February 2026 – Present</p>
+                                </header>
+                                <p>Run a league of 160+ participants and 60+ games, and secured referee funding with a cost proposal based on historical pay rates.</p>
+                            </article>
+                        </div>
+                        <div id="panel-credentials" class="about-panel" role="tabpanel" aria-labelledby="credentials" hidden>
+                            <article class="post credential">
+                                <span class="credential-mark" aria-hidden="true">
+                                    <svg viewBox="0 0 48 48"><rect width="48" height="48" rx="6" fill="#000000"/><text x="24" y="32" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">B</text></svg>
+                                </span>
+                                <div>
+                                    <h3>Bloomberg Market Concepts</h3>
+                                    <p class="post-title">Bloomberg</p>
+                                </div>
+                                <p class="post-meta">December 2024</p>
+                            </article>
+                            <article class="post credential">
+                                <span class="credential-mark" aria-hidden="true">
+                                    <svg viewBox="0 0 48 48"><rect width="48" height="48" rx="6" fill="#000000"/><text x="24" y="32" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">B</text></svg>
+                                </span>
+                                <div>
+                                    <h3>Bloomberg Finance Fundamentals</h3>
+                                    <p class="post-title">Bloomberg</p>
+                                </div>
+                                <p class="post-meta">December 2024</p>
+                            </article>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+        <noscript><style>.about-panel[hidden]{display:block}</style></noscript>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content-wrapper">
-                <div class="contact-info-column">
-                    <div class="contact-info-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                        </div>
-                        <div class="contact-card-content">
-                            <h4>Email</h4>
-                            <a href="mailto:chaluska@muhlenberg.edu">chaluska@muhlenberg.edu</a>
-                        </div>
-                    </div>
-                    <div class="contact-info-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                            </svg>
-                        </div>
-                        <div class="contact-card-content">
-                            <h4>Phone</h4>
-                            <a href="tel:+17327784730">(732) 778-4730</a>
-                        </div>
-                    </div>
-                    <div class="contact-info-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                                <circle cx="12" cy="10" r="3"></circle>
-                            </svg>
-                        </div>
-                        <div class="contact-card-content">
-                            <h4>Location</h4>
-                            <p>Aberdeen, NJ</p>
-                        </div>
-                    </div>
-                    <div class="contact-social">
-                        <a href="https://www.linkedin.com/in/colin-haluska-05b6812b2/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                            </svg>
+        <section id="contact" class="paper contact-band">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <h2>Let’s connect.</h2>
+                    <p>I’m always open to conversations about corporate finance, FP&amp;A, emerging technology and new opportunities.</p>
+                    <div class="contact-icons">
+                        <a class="icon-btn" href="mailto:chaluska@muhlenberg.edu" aria-label="Email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                            <span class="icon-tip" aria-hidden="true">Email</span>
                         </a>
-                        <a href="mailto:chaluska@muhlenberg.edu" class="social-link" aria-label="Email">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
+                        <a class="icon-btn" href="https://www.linkedin.com/in/colin-haluska-05b6812b2/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+                            <span class="icon-tip" aria-hidden="true">LinkedIn</span>
                         </a>
-                        <a href="assets/Colin_Haluska_Resume.pdf" download="Colin_Haluska_Resume.pdf" class="social-link resume-link" id="download-resume" aria-label="Download Colin Haluska resume PDF">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                                <polyline points="14 2 14 8 20 8"></polyline>
-                                <line x1="16" y1="13" x2="8" y2="13"></line>
-                                <line x1="16" y1="17" x2="8" y2="17"></line>
-                                <polyline points="10 9 9 9 8 9"></polyline>
-                            </svg>
-                            <span class="resume-text">Resume</span>
+                        <a class="icon-btn" href="https://github.com/chaluska4" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                            <span class="icon-tip" aria-hidden="true">GitHub</span>
+                        </a>
+                        <a class="icon-btn" href="assets/Colin_Haluska_Resume.pdf" download="Colin_Haluska_Resume.pdf" aria-label="Download résumé">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4V20a1.5 1.5 0 0 1-1.5 1.5h-9.5A1.5 1.5 0 0 1 5.5 20V5A1.5 1.5 0 0 1 7 3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 3.5V8h4.5M12 11.5v6M9.5 15.2 12 17.5l2.5-2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span class="icon-tip" aria-hidden="true">Download résumé</span>
                         </a>
                     </div>
+                    <p class="contact-place">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="11" r="2.1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                        Aberdeen, NJ
+                    </p>
                 </div>
-                <div class="contact-form-column">
-                    <form class="contact-form" id="contact-form" novalidate>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-row">
                         <div class="form-group">
-                            <label for="contact-name" class="form-label">Your Name</label>
-                            <input type="text" id="contact-name" name="name" placeholder="Your Name" class="form-input" required aria-required="true" aria-describedby="name-error">
+                            <label for="contact-name" class="form-label">Your name</label>
+                            <input type="text" id="contact-name" name="name" class="form-input" required autocomplete="name" maxlength="80" placeholder="Your name" aria-describedby="name-error">
                             <span class="form-error" id="name-error" role="alert"></span>
                         </div>
                         <div class="form-group">
-                            <label for="contact-email" class="form-label">Your Email</label>
-                            <input type="email" id="contact-email" name="email" placeholder="Your Email" class="form-input" required aria-required="true" aria-describedby="email-error">
+                            <label for="contact-email" class="form-label">Your email</label>
+                            <input type="email" id="contact-email" name="email" class="form-input" required autocomplete="email" maxlength="120" placeholder="name@email.com" aria-describedby="email-error">
                             <span class="form-error" id="email-error" role="alert"></span>
                         </div>
-                        <div class="form-group">
-                            <label for="contact-subject" class="form-label">Subject</label>
-                            <input type="text" id="contact-subject" name="subject" placeholder="Subject" class="form-input" required aria-required="true" aria-describedby="subject-error">
-                            <span class="form-error" id="subject-error" role="alert"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-message" class="form-label">Your Message</label>
-                            <textarea id="contact-message" name="message" placeholder="Your Message" class="form-input form-textarea" rows="6" required aria-required="true" aria-describedby="message-error"></textarea>
-                            <span class="form-error" id="message-error" role="alert"></span>
-                        </div>
-                        <button type="submit" class="form-submit">
-                            <span class="submit-text">Send Message</span>
-                            <span class="submit-loader" aria-hidden="true"></span>
-                        </button>
-                    </form>
-                </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject" class="form-label">Subject</label>
+                        <input type="text" id="contact-subject" name="subject" class="form-input" required maxlength="140" placeholder="Subject" aria-describedby="subject-error">
+                        <span class="form-error" id="subject-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message" class="form-label">Message</label>
+                        <textarea id="contact-message" name="message" class="form-input form-textarea" rows="4" required maxlength="2000" placeholder="What would you like to discuss?" aria-describedby="message-error"></textarea>
+                        <span class="form-error" id="message-error" role="alert"></span>
+                    </div>
+                    <button type="submit" class="form-submit">Open email app <span aria-hidden="true">→</span></button>
+                    <p class="form-note">Opens a draft in your email app. You send the message from there.</p>
+                    <p id="contact-status" class="form-status" role="status"></p>
+                </form>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Colin Haluska. All rights reserved.</p>
+    <footer class="footer" id="services">
+        <div class="container footer-row">
+            <p>&copy; 2026 Colin Haluska</p>
+            <p><a href="services/">Web services</a> · <a href="https://github.com/chaluska4/chaluska4.github.io" target="_blank" rel="noopener noreferrer">Portfolio source</a></p>
         </div>
     </footer>
 
