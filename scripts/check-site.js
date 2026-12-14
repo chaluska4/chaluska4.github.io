@@ -9,6 +9,10 @@ const required = [
   'script.js',
   'CNAME',
   'favicon.svg',
+  'favicon.ico',
+  'favicon-32.png',
+  'apple-touch-icon.png',
+  'CH.svg',
   'README.md',
   'sitemap.xml',
   'robots.txt',
@@ -35,7 +39,6 @@ function checkHtml(file, html) {
     if (seen.has(id)) errors.push(`${file} duplicate id ${id}`);
     seen.add(id);
   });
-  if (html.includes('favicon.ico')) errors.push(`${file} references missing favicon.ico`);
   if (!html.includes('rel="canonical"')) errors.push(`${file} missing canonical`);
   if (!html.includes('property="og:image"')) errors.push(`${file} missing og:image`);
   for (const attr of ['og:title', 'og:description', 'og:url']) {
@@ -46,8 +49,9 @@ function checkHtml(file, html) {
     if (/^(https?:|mailto:|tel:|#)/.test(href)) return;
     const clean = href.split('#')[0].split('?')[0];
     if (!clean) return;
-    const base = href.startsWith('/') ? '' : path.dirname(file);
-    const target = path.normalize(path.join(base, clean));
+    const target = clean.startsWith('/')
+      ? path.normalize(path.join(process.cwd(), clean.slice(1)))
+      : path.normalize(path.join(path.dirname(file), clean));
     if (!fs.existsSync(target) && !fs.existsSync(path.join(target, 'index.html'))) {
       errors.push(`${file} missing target ${href}`);
     }
@@ -55,7 +59,9 @@ function checkHtml(file, html) {
   const localSrc = [...html.matchAll(/src="([^"]+)"/g)].map((match) => match[1]);
   localSrc.forEach((src) => {
     if (/^(https?:|data:)/.test(src)) return;
-    const target = path.normalize(path.join(path.dirname(file), src));
+    const target = src.startsWith('/')
+      ? path.normalize(path.join(process.cwd(), src.slice(1)))
+      : path.normalize(path.join(path.dirname(file), src));
     if (!fs.existsSync(target)) errors.push(`${file} missing image ${src}`);
   });
   return errors;

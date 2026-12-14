@@ -26,18 +26,16 @@ body.page-home .nav-container {
     margin: 0 auto;
 }
 
-body.page-home .logo-monogram {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 1.65rem;
-    letter-spacing: 0.04em;
-    color: #d6b477;
-    background: none;
-    border: 0;
-    box-shadow: none;
+body.page-home .logo-mark,
+body.page-services .logo-mark {
+    display: block;
+    width: 48px;
+    height: auto;
 }
 
-body.page-home .logo-link:hover .logo-monogram {
-    color: #f5f0e8;
+body.page-home .logo-link:hover .logo-mark,
+body.page-services .logo-link:hover .logo-mark {
+    opacity: 0.82;
 }
 
 body.page-home .nav-link {
@@ -1241,6 +1239,11 @@ body.page-home button:focus-visible {
 
     body.page-home .nav-menu {
         background: #080e19;
+    }
+
+    body.page-home .logo-mark,
+    body.page-services .logo-mark {
+        width: 40px;
     }
 
     body.page-home .nav-toggle {

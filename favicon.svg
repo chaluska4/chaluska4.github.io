@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#080F1C"/>
-  <text x="32" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#D6B477" text-anchor="middle">CH</text>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='#080E19'/><g fill='#D7B477'><path d="M10 2V4.8Q8.8 3.3 6.8 3.3C2 3.3 2 12.7 6.8 12.7Q8.8 12.7 10 11.2V14Q8.7 14.6 6.8 14.6C-0.9 14.6 -0.9 1.4 6.8 1.4Q8.7 1.4 10 2Z M6 5H8V7H12V2H14V14H12V9H8V11H6Z"/></g></svg>
