@@ -90,3 +90,34 @@
     outline: 2px solid #e8eef7;
     outline-offset: 3px;
 }
+
+@media (max-width: 640px) {
+    .case-page {
+        padding: 6.5rem 1rem 3rem;
+    }
+
+    .case-page h1 {
+        font-size: 2.15rem;
+    }
+
+    .case-page p,
+    .case-page li {
+        font-size: 1rem;
+    }
+
+    .case-table-wrap table {
+        min-width: 0;
+        font-size: 0.82rem;
+    }
+
+    .case-table-wrap caption {
+        font-size: 0.78rem;
+        text-align: left;
+        padding: 0.7rem 0.7rem 0;
+    }
+
+    .case-table-wrap th,
+    .case-table-wrap td {
+        padding: 0.5rem 0.45rem;
+    }
+}

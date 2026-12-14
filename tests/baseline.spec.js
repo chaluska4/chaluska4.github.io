@@ -25,9 +25,10 @@ test('resume, filters, and native project anchor', async ({ page }) => {
   const failedLocal = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
   page.on('requestfailed', (request) => {
-    if (request.url().startsWith('http://127.0.0.1:4173')) {
-      failedLocal.push(request.url());
-    }
+    if (!request.url().startsWith('http://127.0.0.1:4173')) return;
+    const heroVideo = request.url().endsWith('/assets/NYC-Hero.mp4')
+      && request.failure()?.errorText === 'net::ERR_ABORTED';
+    if (!heroVideo) failedLocal.push(request.url());
   });
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('/');

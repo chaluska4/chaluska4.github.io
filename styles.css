@@ -3519,12 +3519,18 @@ body {
         font-size: 1.55rem;
     }
 
+    .services-work-section,
+    .services-carousel,
+    .services-carousel-stage {
+        overflow: hidden;
+    }
+
     .services-carousel-nav--prev {
-        left: -2px;
+        left: 6px;
     }
 
     .services-carousel-nav--next {
-        right: -2px;
+        right: 6px;
     }
 
     .services-carousel-card {

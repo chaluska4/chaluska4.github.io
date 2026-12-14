@@ -15,6 +15,12 @@
     border-bottom: 1px solid rgba(214, 180, 119, 0.16);
 }
 
+.logo-mark {
+    display: block;
+    width: 48px;
+    height: auto;
+}
+
 .cta-primary,
 .form-submit {
     background: #d6b477;
@@ -50,4 +56,62 @@ body.page-services .logo-monogram {
     font-family: "Playfair Display", Georgia, serif;
     color: #d6b477;
     font-size: 1.45rem;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        top: 0;
+    }
+
+    .nav-menu {
+        top: 76px;
+        height: calc(100dvh - 76px);
+        align-items: stretch;
+        justify-content: flex-start;
+        padding: 0.75rem 0 2rem;
+        background: #080e19;
+        z-index: 1001;
+    }
+
+    .nav-item {
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-link {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 0 1.5rem;
+    }
+
+    .nav-toggle {
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        gap: 5px;
+    }
+
+    .nav-toggle .bar {
+        display: block;
+        width: 18px;
+        min-width: 0;
+        height: 2px;
+        padding: 0;
+        background: #f3f0e9;
+    }
+
+    .nav-toggle.active .bar:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-toggle.active .bar:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .logo-mark {
+        width: 40px;
+    }
 }
