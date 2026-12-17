@@ -90,21 +90,24 @@
                             <p>An interactive FP&amp;A platform that automates month-end reporting, identifies profitability drivers and models how changes in revenue, margins and operating expenses affect financial performance.</p>
                             <div class="text-links">
                                 <a href="https://close-acceleration-pack.vercel.app/" target="_blank" rel="noopener noreferrer">Explore Platform <span aria-hidden="true">↗</span></a>
-                                <a href="assets/Close-Pack-The-Budget-Gap.mp4" data-demo-open>Watch Demo</a>
+                                <a href="assets/Close-Pack-The-Budget-Gap.mp4" data-demo-play>Watch Demo</a>
                                 <a href="https://github.com/chaluska4/close-acceleration-pack" target="_blank" rel="noopener noreferrer">GitHub</a>
                             </div>
                         </div>
                         <figure class="demo-card" data-demo-stage>
                             <div class="demo-slide is-active" data-demo-slide="video">
-                                <a class="demo-thumb" href="assets/Close-Pack-The-Budget-Gap.mp4" data-demo-open aria-label="Watch Close Acceleration Pack V2 demo">
-                                    <img src="assets/close-pack-v2-poster.jpg" width="1080" height="1350" alt="Close Acceleration Pack V2 scenario: a change in budget gross margin and operating income versus budget.">
-                                    <span class="demo-play" aria-hidden="true">
-                                        <svg viewBox="0 0 24 24"><path d="M9 7.2v9.6l8.2-4.8L9 7.2z" fill="currentColor"/></svg>
-                                    </span>
-                                </a>
+                                <div class="demo-player">
+                                    <button type="button" class="demo-play-hit" data-demo-play aria-label="Play demo">
+                                        <img src="assets/close-pack-v2-poster.jpg" width="1080" height="1350" alt="" decoding="async">
+                                        <span class="demo-play" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24"><path d="M9 7.2v9.6l8.2-4.8L9 7.2z" fill="currentColor"/></svg>
+                                        </span>
+                                    </button>
+                                    <video id="close-demo-video" class="demo-video" controls playsinline preload="none" width="1080" height="1350"></video>
+                                </div>
                             </div>
                             <div class="demo-slide" data-demo-slide="ui" hidden>
-                                <img class="demo-ui" src="assets/close-pack-v2-ui.jpg" width="1440" height="1080" alt="Close Acceleration Pack V2 overview, with December operating income, the variance bridge, and margin cards.">
+                                <img class="demo-ui" src="assets/close-pack-v2-ui.jpg" width="1440" height="1080" alt="Close Acceleration Pack V2 overview, with December operating income, the variance bridge, and margin cards." loading="lazy" decoding="async">
                             </div>
                             <button type="button" class="demo-arrow demo-arrow-prev" data-demo-prev aria-label="Show the interface">
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5 9 12l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -374,14 +377,6 @@
             <p><a href="services/">Web services</a> · <a href="https://github.com/chaluska4/chaluska4.github.io" target="_blank" rel="noopener noreferrer">Portfolio source</a></p>
         </div>
     </footer>
-
-    <dialog id="close-demo" class="video-dialog" aria-labelledby="close-demo-title">
-        <div class="video-dialog-bar">
-            <p id="close-demo-title">Close Acceleration Pack V2</p>
-            <button type="button" class="video-dialog-close" data-demo-close>Close</button>
-        </div>
-        <video id="close-demo-video" controls playsinline preload="none" poster="assets/close-pack-v2-poster.jpg" width="1080" height="1350"></video>
-    </dialog>
 
     <script src="script.js" defer></script>
 </body>

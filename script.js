@@ -361,53 +361,45 @@ if (siteHeader) {
 
 (function initCloseDemo() {
     const stage = document.querySelector('[data-demo-stage]');
-    if (stage) {
-        const slides = [...stage.querySelectorAll('[data-demo-slide]')];
-        let index = 0;
-        const show = (next) => {
-            index = (next + slides.length) % slides.length;
-            slides.forEach((slide, item) => {
-                slide.hidden = item !== index;
-            });
-            const label = index === 0 ? 'Show the interface' : 'Show the demo';
-            stage.querySelectorAll('.demo-arrow').forEach((button) => {
-                button.setAttribute('aria-label', label);
-            });
-        };
-        stage.querySelector('[data-demo-prev]')?.addEventListener('click', () => show(index - 1));
-        stage.querySelector('[data-demo-next]')?.addEventListener('click', () => show(index + 1));
-        show(0);
-    }
-
-    const dialog = document.getElementById('close-demo');
     const video = document.getElementById('close-demo-video');
-    const openers = document.querySelectorAll('[data-demo-open]');
-    const closer = document.querySelector('[data-demo-close]');
-    if (!dialog || !video || !openers.length) return;
+    const player = stage && stage.querySelector('.demo-player');
+    if (!stage || !video || !player) return;
 
+    const slides = [...stage.querySelectorAll('[data-demo-slide]')];
     const source = 'assets/Close-Pack-The-Budget-Gap.mp4';
+    let index = 0;
 
-    const openDemo = () => {
+    const show = (next) => {
+        index = (next + slides.length) % slides.length;
+        slides.forEach((slide, item) => {
+            slide.hidden = item !== index;
+        });
+        if (index !== 0) video.pause();
+        const label = index === 0 ? 'Show the interface' : 'Show the demo';
+        stage.querySelectorAll('.demo-arrow').forEach((button) => {
+            button.setAttribute('aria-label', label);
+        });
+    };
+
+    const playInline = () => {
+        show(0);
         if (!video.getAttribute('src')) video.src = source;
-        video.pause();
-        if (typeof dialog.showModal === 'function') dialog.showModal();
+        player.classList.add('is-started');
+        const attempt = video.play();
+        if (attempt && typeof attempt.catch === 'function') {
+            attempt.catch(() => {});
+        }
     };
 
-    const closeDemo = () => {
-        video.pause();
-        if (dialog.open) dialog.close();
-    };
-
-    openers.forEach((opener) => {
-        opener.addEventListener('click', (event) => {
+    stage.querySelector('[data-demo-prev]')?.addEventListener('click', () => show(index - 1));
+    stage.querySelector('[data-demo-next]')?.addEventListener('click', () => show(index + 1));
+    document.querySelectorAll('[data-demo-play]').forEach((control) => {
+        control.addEventListener('click', (event) => {
             event.preventDefault();
-            openDemo();
+            playInline();
         });
     });
-
-    if (closer) closer.addEventListener('click', closeDemo);
-    dialog.addEventListener('close', () => video.pause());
-    dialog.addEventListener('cancel', () => video.pause());
+    show(0);
 })();
 
 // Add active class styling

@@ -339,12 +339,24 @@ body.page-home .demo-card {
     background: #080e19;
 }
 
-body.page-home .demo-thumb {
+body.page-home .demo-player {
+    position: relative;
+    background: #080e19;
+}
+
+body.page-home .demo-play-hit {
     position: relative;
     display: block;
-    background: #080e19;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
     color: inherit;
-    text-decoration: none;
+    cursor: pointer;
+}
+
+body.page-home .demo-player.is-started .demo-play-hit {
+    display: none;
 }
 
 body.page-home .demo-ui {
@@ -389,12 +401,22 @@ body.page-home .demo-arrow:focus-visible {
     color: #080e19;
 }
 
-body.page-home .demo-thumb img {
+body.page-home .demo-play-hit img,
+body.page-home .demo-video {
     display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 1080 / 1350;
     object-fit: cover;
+    background: #000;
+}
+
+body.page-home .demo-video {
+    display: none;
+}
+
+body.page-home .demo-player.is-started .demo-video {
+    display: block;
 }
 
 body.page-home .demo-play {
@@ -417,60 +439,10 @@ body.page-home .demo-play svg {
     margin-left: 2px;
 }
 
-body.page-home .demo-thumb:hover .demo-play,
-body.page-home .demo-thumb:focus-visible .demo-play {
+body.page-home .demo-play-hit:hover .demo-play,
+body.page-home .demo-play-hit:focus-visible .demo-play {
     background: #d6b477;
     color: #080e19;
-}
-
-body.page-home .video-dialog {
-    width: min(420px, calc((100dvh - 6.5rem) * 1080 / 1350), calc(100vw - 2rem));
-    max-height: calc(100dvh - 2rem);
-    margin: auto;
-    padding: 0;
-    border: 1px solid #2a3649;
-    border-radius: 10px;
-    background: #080e19;
-    color: #f3f0e9;
-    overflow: hidden;
-}
-
-body.page-home .video-dialog::backdrop {
-    background: rgba(8, 14, 25, 0.84);
-}
-
-body.page-home .video-dialog-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.7rem 0.85rem;
-}
-
-body.page-home .video-dialog-bar p {
-    margin: 0;
-    font-family: "IBM Plex Mono", ui-monospace, monospace;
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-body.page-home .video-dialog-close {
-    min-height: 44px;
-    padding: 0 0.2rem;
-    border: 0;
-    background: transparent;
-    color: #d6b477;
-    font-family: Inter, sans-serif;
-    font-size: 0.95rem;
-}
-
-body.page-home .video-dialog video {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1080 / 1350;
-    background: #000;
 }
 
 body.page-home .deck {
