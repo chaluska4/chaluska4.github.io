@@ -326,8 +326,107 @@ body.page-home .cap-grid h2 {
 }
 
 body.page-home .flagship h3 {
-    font-size: clamp(2.6rem, 5vw, 4.4rem);
+    font-size: clamp(2.4rem, 4.4vw, 3.8rem);
     margin: 0 0 0.8rem;
+}
+
+body.page-home .demo-card {
+    margin: 0;
+}
+
+body.page-home .demo-thumb {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border: 1px solid #2a3649;
+    border-radius: 8px;
+    background: #080e19;
+    color: inherit;
+    text-decoration: none;
+}
+
+body.page-home .demo-thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1080 / 1350;
+    object-fit: cover;
+}
+
+body.page-home .demo-play {
+    position: absolute;
+    right: 0.8rem;
+    bottom: 0.75rem;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid #d6b477;
+    background: rgba(8, 14, 25, 0.78);
+    color: #d6b477;
+}
+
+body.page-home .demo-play svg {
+    width: 22px;
+    height: 22px;
+    margin-left: 2px;
+}
+
+body.page-home .demo-thumb:hover .demo-play,
+body.page-home .demo-thumb:focus-visible .demo-play {
+    background: #d6b477;
+    color: #080e19;
+}
+
+body.page-home .video-dialog {
+    width: min(420px, calc((100dvh - 6.5rem) * 1080 / 1350), calc(100vw - 2rem));
+    max-height: calc(100dvh - 2rem);
+    margin: auto;
+    padding: 0;
+    border: 1px solid #2a3649;
+    border-radius: 10px;
+    background: #080e19;
+    color: #f3f0e9;
+    overflow: hidden;
+}
+
+body.page-home .video-dialog::backdrop {
+    background: rgba(8, 14, 25, 0.84);
+}
+
+body.page-home .video-dialog-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 0.85rem;
+}
+
+body.page-home .video-dialog-bar p {
+    margin: 0;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+body.page-home .video-dialog-close {
+    min-height: 44px;
+    padding: 0 0.2rem;
+    border: 0;
+    background: transparent;
+    color: #d6b477;
+    font-family: Inter, sans-serif;
+    font-size: 0.95rem;
+}
+
+body.page-home .video-dialog video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1080 / 1350;
+    background: #000;
 }
 
 body.page-home .deck {

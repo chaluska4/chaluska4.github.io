@@ -359,6 +359,38 @@ if (siteHeader) {
     }
 })();
 
+(function initCloseDemo() {
+    const dialog = document.getElementById('close-demo');
+    const video = document.getElementById('close-demo-video');
+    const openers = document.querySelectorAll('[data-demo-open]');
+    const closer = document.querySelector('[data-demo-close]');
+    if (!dialog || !video || !openers.length) return;
+
+    const source = 'assets/Close-Pack-The-Budget-Gap.mp4';
+
+    const openDemo = () => {
+        if (!video.getAttribute('src')) video.src = source;
+        video.pause();
+        if (typeof dialog.showModal === 'function') dialog.showModal();
+    };
+
+    const closeDemo = () => {
+        video.pause();
+        if (dialog.open) dialog.close();
+    };
+
+    openers.forEach((opener) => {
+        opener.addEventListener('click', (event) => {
+            event.preventDefault();
+            openDemo();
+        });
+    });
+
+    if (closer) closer.addEventListener('click', closeDemo);
+    dialog.addEventListener('close', () => video.pause());
+    dialog.addEventListener('cancel', () => video.pause());
+})();
+
 // Add active class styling
 const style = document.createElement('style');
 style.textContent = `

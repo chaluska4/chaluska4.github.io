@@ -47,17 +47,17 @@ test('resume, filters, and native project anchor', async ({ page }) => {
     counts[label] = (await page.locator('#project-grid .work-card:not([hidden]) h3').allTextContents()).map((title) => title.trim());
   }
   expect(counts.All).toEqual([
-    'Close Acceleration Pack',
+    'Close Acceleration Pack V2',
     'Vaccine Industry Financial Dashboard',
     'Colin Haluska Investments',
     'SFG Application Checker',
   ]);
   expect(counts['FP&A & Reporting']).toEqual([
-    'Close Acceleration Pack',
+    'Close Acceleration Pack V2',
     'Vaccine Industry Financial Dashboard',
   ]);
   expect(counts['Fintech & Automation']).toEqual([
-    'Close Acceleration Pack',
+    'Close Acceleration Pack V2',
     'Colin Haluska Investments',
     'SFG Application Checker',
   ]);

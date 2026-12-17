@@ -1,9 +1,9 @@
 const { chromium } = require('@playwright/test');
 
 const cards = [
-  ['assets/og-home.jpg', 'Colin Haluska', 'Corporate Finance & FP&A', 'Close Acceleration Pack'],
+  ['assets/og-home.jpg', 'Colin Haluska', 'Corporate Finance & FP&A', 'Close Acceleration Pack V2'],
   ['assets/og-services.jpg', 'Colin Haluska', 'Web services', 'Sites for financial professionals'],
-  ['assets/og-close.jpg', 'Close Acceleration Pack', '$58.5K shortfall', 'Budget bridge reconciles to $0'],
+  ['assets/og-close.jpg', 'Close Acceleration Pack V2', 'Variance, scenarios, decisions', 'Interactive FP&A platform'],
   ['assets/og-vaccine.jpg', 'Vaccine dashboard', 'Data Lab, first place', 'Revenue after the 2022 peak'],
 ];
 

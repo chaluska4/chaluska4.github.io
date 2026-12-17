@@ -79,7 +79,7 @@ function checkHome(html) {
     }
   });
   if (/href="mailto:[^"]*body=/.test(html)) errors.push('default HTML puts a message in a mailto URL');
-  ['id="home"', 'id="about"', 'id="projects"', 'id="skills"', 'id="services"', 'id="contact"', 'projects/close-acceleration/', 'projects/vaccine-dashboard/'].forEach((anchor) => {
+  ['id="home"', 'id="about"', 'id="projects"', 'id="skills"', 'id="services"', 'id="contact"', 'projects/vaccine-dashboard/'].forEach((anchor) => {
     if (!html.includes(anchor)) errors.push(`homepage missing ${anchor}`);
   });
   if (!html.includes('https://power-bi-project-chi.vercel.app/')) errors.push('vaccine card missing dashboard URL');

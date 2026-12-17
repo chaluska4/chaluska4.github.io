@@ -6,7 +6,7 @@ Static site for [colinhaluska.com](https://colinhaluska.com/). It presents finan
 
 - `/` home
 - `/services/` client offerings and pricing
-- `/projects/close-acceleration/` December close case
+- `/projects/close-acceleration/` Close Acceleration Pack V2
 - `/projects/vaccine-dashboard/` vaccine industry case
 
 ## Preview
