@@ -419,6 +419,113 @@ body.page-home .demo-player.is-started .demo-video {
     display: block;
 }
 
+body.page-home .demo-screen,
+body.page-home .demo-theater-copy,
+body.page-home .demo-exit {
+    display: none;
+}
+
+body.page-home .demo-screen {
+    position: absolute;
+    top: 0.7rem;
+    left: 0.7rem;
+    z-index: 3;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #d6b477;
+    border-radius: 50%;
+    background: rgba(8, 14, 25, 0.82);
+    color: #d6b477;
+    cursor: pointer;
+}
+
+body.page-home .demo-screen svg {
+    width: 18px;
+    height: 18px;
+}
+
+body.page-home .demo-player.is-started .demo-screen {
+    display: grid;
+}
+
+body.page-home .demo-screen:hover,
+body.page-home .demo-screen:focus-visible,
+body.page-home .demo-exit:hover,
+body.page-home .demo-exit:focus-visible {
+    background: #d6b477;
+    color: #080e19;
+}
+
+body.page-home .demo-player.is-theater {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 380px);
+    align-items: center;
+    gap: 4vw;
+    padding: 5vh 5vw;
+    background: #080e19;
+}
+
+body.page-home .demo-player.is-theater .demo-video {
+    height: 90vh;
+    width: auto;
+    max-width: 100%;
+    justify-self: end;
+}
+
+body.page-home .demo-player.is-theater .demo-theater-copy {
+    display: block;
+}
+
+body.page-home .demo-theater-title {
+    margin: 0 0 0.8rem;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    font-weight: 500;
+    line-height: 1.05;
+    color: #f3f0e9;
+}
+
+body.page-home .demo-theater-copy p:last-of-type {
+    max-width: 36ch;
+    color: #f3f0e9;
+    line-height: 1.55;
+}
+
+body.page-home .demo-exit {
+    min-height: 44px;
+    margin-top: 1.2rem;
+    padding: 0.45rem 0.9rem;
+    border: 1px solid #d6b477;
+    border-radius: 999px;
+    background: transparent;
+    color: #d6b477;
+    font-family: Inter, sans-serif;
+}
+
+body.page-home .demo-player.is-theater .demo-exit {
+    display: inline-flex;
+    align-items: center;
+}
+
+body.page-home .demo-player.is-theater .demo-screen {
+    position: fixed;
+    top: 1.1rem;
+    right: 1.1rem;
+    left: auto;
+}
+
+@media (max-width: 899px) {
+    body.page-home .demo-screen,
+    body.page-home .demo-player.is-started .demo-screen {
+        display: none;
+    }
+}
+
 body.page-home .demo-play {
     position: absolute;
     right: 0.8rem;

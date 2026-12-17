@@ -366,15 +366,33 @@ if (siteHeader) {
     if (!stage || !video || !player) return;
 
     const slides = [...stage.querySelectorAll('[data-demo-slide]')];
+    const screenButton = player.querySelector('[data-demo-screen]');
     const source = 'assets/Close-Pack-The-Budget-Gap.mp4';
+    const desktop = window.matchMedia('(min-width: 900px)');
     let index = 0;
+
+    const setScreenLabel = (open) => {
+        if (!screenButton) return;
+        screenButton.setAttribute('aria-pressed', open ? 'true' : 'false');
+        screenButton.setAttribute('aria-label', open ? 'Exit full screen' : 'Full screen');
+    };
+
+    const theater = (open) => {
+        if (!desktop.matches) return;
+        player.classList.toggle('is-theater', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+        setScreenLabel(open);
+    };
 
     const show = (next) => {
         index = (next + slides.length) % slides.length;
         slides.forEach((slide, item) => {
             slide.hidden = item !== index;
         });
-        if (index !== 0) video.pause();
+        if (index !== 0) {
+            video.pause();
+            theater(false);
+        }
         const label = index === 0 ? 'Show the interface' : 'Show the demo';
         stage.querySelectorAll('.demo-arrow').forEach((button) => {
             button.setAttribute('aria-label', label);
@@ -384,6 +402,8 @@ if (siteHeader) {
     const playInline = () => {
         show(0);
         if (!video.getAttribute('src')) video.src = source;
+        if (desktop.matches) video.setAttribute('controlslist', 'nofullscreen');
+        else video.removeAttribute('controlslist');
         player.classList.add('is-started');
         const attempt = video.play();
         if (attempt && typeof attempt.catch === 'function') {
@@ -398,6 +418,16 @@ if (siteHeader) {
             event.preventDefault();
             playInline();
         });
+    });
+    screenButton?.addEventListener('click', () => theater(!player.classList.contains('is-theater')));
+    player.querySelector('[data-demo-exit]')?.addEventListener('click', () => theater(false));
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && player.classList.contains('is-theater')) theater(false);
+    });
+    document.addEventListener('fullscreenchange', () => {
+        if (!desktop.matches || document.fullscreenElement !== video) return;
+        document.exitFullscreen();
+        theater(true);
     });
     show(0);
 })();
