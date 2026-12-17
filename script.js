@@ -360,6 +360,25 @@ if (siteHeader) {
 })();
 
 (function initCloseDemo() {
+    const stage = document.querySelector('[data-demo-stage]');
+    if (stage) {
+        const slides = [...stage.querySelectorAll('[data-demo-slide]')];
+        let index = 0;
+        const show = (next) => {
+            index = (next + slides.length) % slides.length;
+            slides.forEach((slide, item) => {
+                slide.hidden = item !== index;
+            });
+            const label = index === 0 ? 'Show the interface' : 'Show the demo';
+            stage.querySelectorAll('.demo-arrow').forEach((button) => {
+                button.setAttribute('aria-label', label);
+            });
+        };
+        stage.querySelector('[data-demo-prev]')?.addEventListener('click', () => show(index - 1));
+        stage.querySelector('[data-demo-next]')?.addEventListener('click', () => show(index + 1));
+        show(0);
+    }
+
     const dialog = document.getElementById('close-demo');
     const video = document.getElementById('close-demo-video');
     const openers = document.querySelectorAll('[data-demo-open]');
